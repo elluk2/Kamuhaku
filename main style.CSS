@@ -1,1 +1,22 @@
+/* Koko sivun tyyli */
+body {
+    background-color: aliceblue;
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
 
+/* Sisältöalue */
+div {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Otsikkoalue */
+header {
+    background-color: rgb(0, 121, 194);
+    color: aliceblue;
+    padding: 1px;
+    text-align: center;
+}
