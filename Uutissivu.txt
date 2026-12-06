@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kamuhaku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <header>
+        <h1>Ei kaveria opiskelijatapahtumiin? Nyt siihen tulee muutos.</h1>
+        </header>
+        <img src="https://i.media.fi/incoming/bhgw9k/8820933.jpg/alternates/LANDSCAPE_720/8820933.jpg" width="100%">
+        <h3>Mitä jos opiskelijatapahtumiin ei halua lähteä yksin?</h3>
+        <p>Opiskelijatapahtumat ovat iso osa nykyaikaista opiskelijakulttuuria ja vaikka tapahtumiin lähdetäänkin usein etsimään uusia tuttavuuksia, jäävät ne monelta väliin kaverin puutteen vuoksi. Tähän on tulossa muutos, sillä haluamme lanseerata uuden tavan löytää itselleen tuttavuuksia joiden kanssa lähteä kiertämään tapahtumia.</p>
+        <h3>Miten Kamuhaku toimii?</h3>
+        <p>Kamuhaku on uudenlainen tapa löytää seuraa erilaisiin opiskelijatapahtumiin, kaipasit sitten kokonaista ryhmää tai vain yhtä kaveria, se onnistuu. Palvelun sisältä löytyy suuri määrä tulevia tapahtumia joihin on mahdollista hakea kaveria mukaan. Ennen tapahtumien alkua käyttäjät voivat keskustella toisilleen automaattisesti luodin ryhmächatin välityksellä, näin voidaan sopia myös esimerkiksi tapaamispaikoista ja ajoista. Kamuhaku toimii osana Haaga-Helian CampusConnect -palvelua. </p>
+        <p>"Monimuodon opiskelijana on hankala yhteisöllistyä ja löytää uusia opiskelijakavereita" tämä lause on kuultu monen monimuodon opiskelijan suusta ja siksi haluammekin kehittää tavan helpottaa tapaa tavata uusia opiskelijatuttavuuksia. Etenkin samaa alaa opiskeleville voi olla hyödyksikin tavata uusia tuttavuuksia ihan opiskeluja ajatellen. </p>
+        <img src="https://www.haaga-helia.fi/sites/default/files/styles/embedded_media_16_10_max_978_x_611/public/image/imported/7ba4fb04-d48f-4364-9a56-2d677a16e47b.jpg.webp?itok=44P7y19N" width="100%">
+    <body>
+            <ul>
+                <li>Mitä jos opiskelijatapahtumiin ei halua lähteä yksin?</li>
+                <li>Miten Kamuhaku toimii?</li>
+            </ul>
+    </body>
+    </div>
+</body>
